@@ -1,5 +1,7 @@
 # Pipeline IQ — B2B Revenue & CRM Analytics
 
+**The CRM data is sample data, not a real company's,** so the findings show the method.
+
 Sales pipeline analytics on 8,800 CRM opportunities: a SQL data model, account
 segmentation, a backtested revenue forecast, and a model of what drives wins —
 plus a Power BI dashboard and a short set of recommendations.
