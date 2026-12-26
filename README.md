@@ -4,7 +4,7 @@
 
 Sales pipeline analytics on 8,800 CRM opportunities: a SQL data model, account
 segmentation, a backtested revenue forecast, and a model of what drives wins —
-plus a Power BI dashboard and a short set of recommendations.
+plus a Power BI data export with a build guide and a short set of recommendations.
 
 ![Monthly bookings with backtested next-quarter forecast](assets/01_revenue_forecast.png)
 
