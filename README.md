@@ -10,7 +10,6 @@ plus a Power BI data export with a build guide and a short set of recommendation
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
 ![SQL](https://img.shields.io/badge/SQL-DuckDB-lightgrey)
-![Power BI](https://img.shields.io/badge/BI-Power%20BI-yellow)
 
 **Question I set out to answer:** which segments, reps, and deals should the sales
 team focus on next quarter, and what will we actually close?
@@ -140,7 +139,7 @@ pipeline-iq/
 
 ## Tech stack
 
-**Python** (pandas, numpy, scikit-learn, matplotlib) · **SQL** (DuckDB) · **Power BI** · isolated `venv`.
+**Python** (pandas, numpy, scikit-learn, matplotlib) · **SQL** (DuckDB) · Power BI data export · isolated `venv`.
 
 ## Notes & limitations
 
